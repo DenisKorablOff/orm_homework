@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Byte-code
+__pycache__/
+*.py[cod]
+
+# Other
+*.log
